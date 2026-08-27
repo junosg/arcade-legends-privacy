@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Arcade Legends</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+    :root {
+        --screen: #070B1A;
+        --panel: #0C1226;
+        --ink: #D8E4F0;
+        --dim: #8FA3BF;
+        --teal: #AEF2DC;
+        --amber: #F2C14E;
+        --rule: #22608C;
+
+        --arcade: "Press Start 2P", ui-monospace, monospace;
+        --body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+        margin: 0;
+        padding: 0;
+        background: var(--screen);
+        color: var(--ink);
+        font-family: var(--body);
+        font-size: 17px;
+        line-height: 1.65;
+        -webkit-text-size-adjust: 100%;
+    }
+
+    /* The scanlines the app wears, at a fraction of the strength. A document
+       has to stay readable for ten minutes; the game only has to look like an
+       arcade for a few seconds at a time. */
+    body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        background: repeating-linear-gradient(
+            to bottom,
+            rgba(0, 0, 0, 0.16) 0px,
+            rgba(0, 0, 0, 0.16) 1px,
+            transparent 1px,
+            transparent 3px);
+        z-index: 1;
+    }
+
+    .wrap {
+        position: relative;
+        z-index: 2;
+        max-width: 46rem;
+        margin: 0 auto;
+        padding: 3rem 1.25rem 5rem;
+    }
+
+    header {
+        border-bottom: 2px solid var(--rule);
+        padding-bottom: 1.75rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .game {
+        font-family: var(--arcade);
+        font-size: clamp(0.8rem, 3.6vw, 1.15rem);
+        color: var(--teal);
+        line-height: 1.5;
+        margin: 0 0 0.9rem;
+    }
+
+    h1 {
+        font-family: var(--arcade);
+        font-size: clamp(0.7rem, 3vw, 0.95rem);
+        color: var(--amber);
+        line-height: 1.6;
+        margin: 0 0 1.1rem;
+        font-weight: normal;
+    }
+
+    .dates {
+        font-size: 0.85rem;
+        color: var(--dim);
+        margin: 0;
+    }
+
+    h2 {
+        font-family: var(--arcade);
+        font-size: clamp(0.65rem, 2.7vw, 0.8rem);
+        color: var(--teal);
+        line-height: 1.7;
+        margin: 3rem 0 1rem;
+        font-weight: normal;
+    }
+
+    h2::before {
+        content: "▸ ";
+        color: var(--amber);
+    }
+
+    p, li { margin: 0 0 1rem; }
+
+    ul { padding-left: 1.3rem; }
+
+    li::marker { color: var(--rule); }
+
+    a { color: var(--teal); }
+
+    a:hover { color: var(--amber); }
+
+    strong { color: #FFFFFF; }
+
+    /* The one claim most people are actually looking for. */
+    .lead {
+        border-left: 3px solid var(--amber);
+        background: var(--panel);
+        padding: 1.1rem 1.25rem;
+        margin: 0 0 1rem;
+    }
+
+    .lead p:last-child { margin-bottom: 0; }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 0 0 1.25rem;
+        font-size: 0.95rem;
+    }
+
+    /* Tables are the widest thing here, so they scroll rather than the page. */
+    .scroll { overflow-x: auto; }
+
+    th, td {
+        text-align: left;
+        padding: 0.6rem 0.75rem;
+        border-bottom: 1px solid rgba(34, 96, 140, 0.45);
+        vertical-align: top;
+    }
+
+    th {
+        color: var(--amber);
+        font-weight: 600;
+        font-size: 0.8rem;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        white-space: nowrap;
+    }
+
+    footer {
+        margin-top: 4rem;
+        padding-top: 1.5rem;
+        border-top: 2px solid var(--rule);
+        font-size: 0.85rem;
+        color: var(--dim);
+    }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+    <p class="game">ARCADE LEGENDS</p>
+    <h1>PRIVACY POLICY</h1>
+    <p class="dates">Effective 27 August 2026 &middot; Last updated 27 August 2026</p>
+</header>
+
+<div class="lead">
+    <p><strong>You can play this game without giving us your name, your email
+    address, or any way to contact you.</strong> A new player gets an anonymous
+    guest account with no email attached to it. Signing in with Google is
+    optional, and it is the only thing that ever tells us an email address.</p>
+</div>
+
+<p>Arcade Legends is a mobile arcade game published by <strong>Numa</strong>
+(package <code>com.numa.arcadelegends</code>). This policy explains what the app
+collects, why, and how to get rid of it.</p>
+
+<h2>WHAT WE COLLECT</h2>
+
+<div class="scroll">
+<table>
+    <thead>
+        <tr><th>Data</th><th>When</th><th>Why</th></tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>A random account ID</td>
+            <td>First launch</td>
+            <td>To tell one player's scores from another's. It is a random
+                identifier, not derived from your device or from you.</td>
+        </tr>
+        <tr>
+            <td>Your alias<br><span style="color:var(--dim)">up to 16 characters</span></td>
+            <td>When you choose one</td>
+            <td>To label your scores on the leaderboards. You pick it, and it
+                does not have to be your real name.</td>
+        </tr>
+        <tr>
+            <td>Your scores and when you set them</td>
+            <td>Each ranked run</td>
+            <td>To build the global and seasonal leaderboards and award
+                end-of-season badges.</td>
+        </tr>
+        <tr>
+            <td>Your email address</td>
+            <td><strong>Only</strong> if you sign in with Google</td>
+            <td>So you can get your scores back on a new device. Guests never
+                provide one.</td>
+        </tr>
+        <tr>
+            <td>Advertising identifiers</td>
+            <td>When ads are shown</td>
+            <td>Collected by Google AdMob, not by us. See
+                <em>Advertising</em> below.</td>
+        </tr>
+    </tbody>
+</table>
+</div>
+
+<p>That is the entire list. <strong>The app contains no analytics or crash
+reporting SDK of any kind</strong> — we do not track how you use the app, what
+screens you open, or how long you play.</p>
+
+<h2>WHAT IS PUBLIC</h2>
+
+<p>The leaderboards are public inside the app. Anyone playing can see your
+<strong>alias</strong>, your <strong>score</strong>, and any
+<strong>season badges</strong> you have won, and can tap your name to see your
+profile. Your email address is never shown to other players, and neither is
+anything else.</p>
+
+<p>Choose an alias you are comfortable with strangers seeing. You can change it
+later.</p>
+
+<h2>SCORES YOU SET OFFLINE STAY ON YOUR DEVICE</h2>
+
+<p>If you play without being online, the score is kept on your phone and is
+never sent anywhere. Only runs played while connected are eligible for the
+global board. This is a rule about fairness rather than privacy, but the effect
+is the same: offline play leaves our servers knowing nothing about it.</p>
+
+<h2>WHAT IS STORED ON YOUR PHONE</h2>
+
+<ul>
+    <li>Your sign-in session, so you do not have to sign in every time</li>
+    <li>Your device high scores</li>
+    <li>Your sound, vibration and display settings</li>
+    <li>A count of how many runs you have played, used to space out ads</li>
+</ul>
+
+<p>All of it is removed when you uninstall the app.</p>
+
+<h2>WHERE YOUR DATA LIVES</h2>
+
+<p>Accounts and scores are stored with
+<a href="https://supabase.com/privacy" rel="noopener">Supabase</a>, which hosts
+the game's database and handles sign-in. Supabase processes this data on our
+behalf. Depending on where you are, that may involve your data being stored
+outside your own country.</p>
+
+<h2>ADVERTISING</h2>
+
+<p>The game shows occasional full-screen ads between runs through
+<strong>Google AdMob</strong>. To do that, Google may collect and process device
+and advertising identifiers, your approximate location derived from your IP
+address, and information about the ads you are shown. This is Google's
+processing, governed by
+<a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google's
+privacy policy</a>.</p>
+
+<p>If you are in the European Economic Area or the United Kingdom, the app asks
+for your consent before requesting any ad, using Google's User Messaging
+Platform. <strong>The consent prompt appears before the first ad request, not
+alongside it</strong> — if you decline, no ad is ever requested and the game
+carries on without them.</p>
+
+<p>You can reset or delete your advertising ID at any time from your Android
+settings, under <em>Settings &rarr; Privacy &rarr; Ads</em>. Deleting your
+account, below, also stops any further ad requests being associated with it.</p>
+
+<h2>DELETING YOUR ACCOUNT</h2>
+
+<p>There is a <strong>Delete account</strong> button inside the app, under
+<em>More &rarr; Account</em>. It removes your account, your alias, your scores
+and your badges.
+Deletion is immediate and permanent, and your entries disappear from the
+leaderboards with it. We keep nothing behind.</p>
+
+<p>You do not have to contact us or wait for a reply to do this.</p>
+
+<h2>YOUR RIGHTS</h2>
+
+<p>Depending on where you live, you may have the right to see a copy of your
+data, correct it, delete it, or object to how it is used. Deletion is built into
+the app and needs no request. For anything else, write to us using the address
+below and we will respond within 30 days.</p>
+
+<h2>CHILDREN</h2>
+
+<p>Arcade Legends is not directed at children under 13, and we do not knowingly
+collect data from them. If you believe a child has given us information, write
+to us and we will delete it.</p>
+
+<h2>CHANGES</h2>
+
+<p>If this policy changes in a way that matters, we will update the date at the
+top of this page and, where the change is significant, say so in the app. The
+current version is always the one published here.</p>
+
+<h2>CONTACT</h2>
+
+<p>Questions about this policy or your data:
+<a href="mailto:code.dev.juno@gmail.com">code.dev.juno@gmail.com</a></p>
+
+<footer>
+    <p>Arcade Legends is published by Numa. This policy covers the Android app
+    <code>com.numa.arcadelegends</code> and no other product.</p>
+</footer>
+
+</div>
+</body>
+</html>
